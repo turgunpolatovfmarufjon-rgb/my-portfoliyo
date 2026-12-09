@@ -80,3 +80,28 @@ footer {
 #contact {
     background-color: #182630;
 }
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables
+.env
+.env.local
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101820;
+    color: white;
+}
+
+/* New style */
+button:hover {
+    opacity: 0.8;
+}
